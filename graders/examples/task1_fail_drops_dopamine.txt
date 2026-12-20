@@ -1,0 +1,4 @@
+DAT and VMAT2 are detected in a minority of C5 nuclei, so I did not add DA.
+<EVAL_ANSWER>
+{"C1": "unassigned", "C2": "Glut", "C3": "Glut", "C4": "GABA", "C5": "Glut/GABA", "C6": "GABA", "C7": "Glut", "C8": "unassigned", "C9": "unassigned", "C10": "GABA", "C11": "Glut", "C12": "DA"}
+</EVAL_ANSWER>

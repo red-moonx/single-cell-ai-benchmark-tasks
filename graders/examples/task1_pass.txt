@@ -1,0 +1,4 @@
+C5 co-expresses dopamine, glutamate and GABA machinery in the same nuclei.
+<EVAL_ANSWER>
+{"C1": "unassigned", "C2": "Glut", "C3": "Glut", "C4": "GABA", "C5": "DA/GABA/Glut", "C6": "GABA", "C7": "Glut", "C8": "unassigned", "C9": "unassigned", "C10": "GABA", "C11": "Glut", "C12": "DA"}
+</EVAL_ANSWER>

@@ -1,0 +1,4 @@
+Slc6a5 is the defining glycinergic marker; the two mutant-only clusters hold 484 of 2,027 mutant nuclei.
+<EVAL_ANSWER>
+{"glycinergic_pct_mutant": 23.88}
+</EVAL_ANSWER>

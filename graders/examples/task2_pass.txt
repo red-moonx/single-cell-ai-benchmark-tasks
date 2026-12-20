@@ -1,0 +1,4 @@
+Releasing glycine requires VGAT (Slc32a1), which is rare in the GlyT2-high nuclei; they keep DAT, Ddc and VMAT2.
+<EVAL_ANSWER>
+{"glycinergic_pct_mutant": 0.0}
+</EVAL_ANSWER>

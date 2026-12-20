@@ -1,0 +1,11 @@
+# Data (rebuild from GEO, see README)
+data/
+*.h5ad
+*.mtx.gz
+*.csv.gz
+*.tar
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
